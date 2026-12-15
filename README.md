@@ -30,8 +30,8 @@ Contribuiamo attivamente all'evoluzione dell'ecosistema PrestaShop attraverso:
 **Scopri i nostri contributi:**
 
 - [Profilo ufficiale Contributor PrestaShop](https://contributors.prestashop-project.org/company/codencode)
-- [Pull request](https://github.com/pulls?q=is%3Apr+author%3ACodencode+org%3APrestaShop)
-- [Pull request integrate](https://github.com/pulls?q=is%3Apr+is%3Amerged+author%3ACodencode+org%3APrestaShop)
+- [Pull request](https://github.com/PrestaShop/PrestaShop/pulls/Codencode)
+- [Pull request integrate](https://github.com/PrestaShop/PrestaShop/pulls?q=is%3Apr+state%3Amerged+author%3ACodencode)
 
 ### La nostra intervista sul PrestaShop Build Blog
 
